@@ -1,0 +1,31 @@
+# 环境与密钥（切勿提交）
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 测试与工具
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 系统与 IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# 本地大文件（按需取消注释）
+# pretrained/
+# data/vectorstore/
